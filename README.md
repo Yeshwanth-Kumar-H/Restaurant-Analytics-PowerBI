@@ -67,7 +67,7 @@ SUMX(
 
 ---
 
-## 3. Results & Solution (5-Page Interactive Report)
+## 3. Results (5-Page Interactive Report)
 
 ### Key Insights
 * **Peak Ordering Hours:** Orders spike during **Lunch (11 AM – 1 PM)** and **Dinner (7 PM – 9 PM)**, while afternoon hours (2 PM – 5 PM) are quiet.
