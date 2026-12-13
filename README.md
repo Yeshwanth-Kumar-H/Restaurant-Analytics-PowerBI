@@ -12,21 +12,21 @@ An interactive multi-page Power BI dashboard analyzing sales, order fulfillment,
 
 ## 1. Project Overview
 
-This project was built to practice end-to-end Business Intelligence workflow in Power BI — from data modeling and cleaning in Power Query to authoring custom DAX measures and designing an intuitive, multi-page analytical report.
+I built this student project to practice an end-to-end Business Intelligence workflow in Power BI — cleaning raw tables in Power Query, connecting them in a Star Schema, writing DAX calculations, and creating a multi-page report.
 
-The dataset contains ~36,000 orders spanning 7 months of operations across 30 partner restaurant venues and 200 registered members in 5 cities. The goal of the dashboard is to help management quickly answer practical operational questions:
-- What are the monthly and daily revenue trends across the business?
-- Which times of day experience peak order volumes?
-- Which partner restaurants and cuisines drive the highest commission and revenue?
-- How are customers distributed across cities and loyalty tiers?
-- Which menu items and dietary categories (Vegan, Meat, Cheese) perform best?
+The dataset contains ~36,000 orders across 7 months from 30 partner restaurants and 200 members in 5 cities. The dashboard helps answer everyday business questions:
+- How do monthly and daily sales trend over time?
+- Which hours of the day are busiest for orders?
+- Which restaurants and cuisines bring in the most revenue and commission?
+- How are customers spread across cities and loyalty tiers?
+- Which menu items and food categories (Vegan, Meat, Cheese) sell best?
 
 ---
 
 ## 2. Dashboard Pages
 
-### 📊 Executive Overview
-Displays top-level business health: YTD Revenue ($3.16M), Month-over-Month growth, order completion counts, revenue breakdown by restaurant cuisine, and an hourly order distribution chart identifying rush periods.
+### 📊 Sales Overview
+Shows top KPIs like YTD Revenue ($3.16M), Month-over-Month change, completed orders, revenue by cuisine, and an hourly order chart highlighting lunch and dinner rush hours.
 ![Executive Overview](./screenshots/page2_executive_overview.png)
 
 ---
@@ -61,20 +61,20 @@ Provides a clean landing page with high-level KPI cards and direct navigation bu
   - Order volume spikes sharply during **Lunch (11 AM – 1 PM)** and **Dinner (7 PM – 9 PM)**.
   - The afternoon period (2 PM – 5 PM) experiences very low demand, presenting opportunities for off-peak promotions or optimizing kitchen shifts.
 
-- **Geographic Demand Concentration:**
-  - **Herzelia** and **Ramat Hasharon** account for more than **50% of all orders**, representing the primary delivery demand hubs.
+- **Top Cities by Orders:**
+  - **Herzelia** and **Ramat Hasharon** together account for over **50% of all orders**, making them the busiest delivery cities.
 
 - **Menu & Dietary Preferences:**
-  - **Cheese** and **Vegan** menu items generate the highest total sales volume and revenue, outpacing traditional meat-based options.
+  - **Cheese** and **Vegan** menu items bring in the highest order volume and revenue.
 
-- **Partner Performance Distribution:**
-  - A small group of high-volume partner restaurants drives the majority of total platform revenue and commission income.
+- **Top Partner Restaurants:**
+  - A small group of popular partner restaurants brings in most of the total revenue and commission.
 
 ---
 
 ## 4. Data Modeling (Star Schema)
 
-The underlying dataset was normalized into an efficient **Star Schema** in Power BI to ensure fast visual rendering and accurate filter propagation:
+I organized the tables into a **Star Schema** in Power BI so filters and visuals work cleanly together:
 
 - **Fact Tables:**
   - `orders` (order timestamp, status, customer ID, restaurant ID)
@@ -131,9 +131,9 @@ SUMX(
 
 ## 6. Tools Used
 
-- **Power BI Desktop:** Report design, data modeling, DAX measure creation.
-- **Power Query:** Data cleaning, type casting, relationship preparation.
-- **Star Schema Design:** 1-to-many relationship modeling and filter direction optimization.
+- **Power BI Desktop:** Designing visuals, connecting tables, and writing DAX measures.
+- **Power Query:** Cleaning data, setting column types, and preparing tables.
+- **Star Schema Design:** Connecting fact and dimension tables with 1-to-many relationships.
 
 ---
 
@@ -150,7 +150,7 @@ SUMX(
 
 ## 8. Author
 
-- **Developer:** Yeshwanth Kumar H
-- **Background:** Big Data Analytics Postgraduate Student, St. Joseph's University
+- **Name:** Yeshwanth Kumar H
+- **Course:** MSc Big Data Analytics Student, St. Joseph's University, Bengaluru
 - **GitHub:** [@Yeshwanth-Kumar-H](https://github.com/Yeshwanth-Kumar-H)
 - **LinkedIn:** [Yeshwanth Kumar H](https://www.linkedin.com/in/yeshwanth-kumar-h/)
